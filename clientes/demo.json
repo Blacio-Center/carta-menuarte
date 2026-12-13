@@ -1,0 +1,156 @@
+{
+  "id": "demo",
+  "plan": "premium",
+  "negocio": {
+    "nombre": "MenuArte Demo",
+    "logo": "",
+    "infoHorario": "Lunes a Domingo · 13:00 a 16:00 y 20:00 a 23:30",
+    "direccion": "Calle Mayor 15, Madrid",
+    "urlResena": "https://g.page/r/ejemplo/review",
+    "textoAlergenos": "Consulte con nuestro personal en caso de alergias o intolerancias alimentarias."
+  },
+  "diseno": {
+    "modoFondo": "imagen",
+    "fondoImagen": "img/fondo-madera.jpeg",
+    "fondoColor": "#f4f6f9",
+    "veloOscuro": 0.1,
+    "colorPrimario": "#0d1242",
+    "colorSecundario": "#0066ff"
+  },
+  "modulos": {
+    "banner": {
+      "activo": true,
+      "texto": "🍲 Hoy: Cocido madrileño casero · ¡Reserva tu mesa!"
+    },
+    "reservaMesa": {
+      "activo": true,
+      "texto": "Reservar mesa",
+      "url": "https://wa.me/34600000000?text=Hola,%20quiero%20reservar%20una%20mesa"
+    },
+    "menus": true,
+    "carta": true
+  },
+  "botones": [
+    {
+      "id": "menus",
+      "texto": "Ver Menús",
+      "destino": "seccion-menus",
+      "colorFondo": "#0d1242",
+      "colorTexto": "#ffffff"
+    },
+    {
+      "id": "carta",
+      "texto": "Ver Carta",
+      "destino": "seccion-carta",
+      "colorFondo": "#0066ff",
+      "colorTexto": "#ffffff"
+    },
+    {
+      "id": "btn-1797167128622",
+      "texto": "Cervezas",
+      "destino": "extra",
+      "tipoExtra": "imagen",
+      "textoExtra": "Caña | 2,50 € | Bien fría\nTercio Especial | 3,20 €",
+      "imagenesExtra": [
+        "https://www.canbiel.com/imatge/1039/CARTA%20DE%20CERVEZAS_page-0001.jpg?amplada-maxima=1400"
+      ],
+      "colorFondo": "#ca931c",
+      "colorTexto": "#ffffff"
+    }
+  ],
+  "menus": [
+    {
+      "titulo": "Menú del Día",
+      "horario": "De lunes a viernes · 13:00 a 16:00",
+      "precio": "13,50 €",
+      "bloques": [
+        {
+          "subtitulo": "PRIMEROS A ELEGIR",
+          "platos": [
+            "Salmorejo cordobés con virutas de jamón y huevo",
+            "Ensalada templada de queso de cabra y frutos secos",
+            "Lentejas estofadas a la riojana",
+            "Macarrones gratinados a la boloñesa casera"
+          ]
+        },
+        {
+          "subtitulo": "SEGUNDOS A ELEGIR",
+          "platos": [
+            "Entrecot de ternera a la parrilla con patatas fritas",
+            "Merluza a la romana con ensalada verde",
+            "Pechuga de pollo a la plancha con verduras salteadas",
+            "Albóndigas caseras en salsa española"
+          ]
+        }
+      ],
+      "incluye": "Incluye pan, bebida (agua, refresco, caña o copa de vino) y postre o café."
+    },
+    {
+      "titulo": "Menú Fin de Semana",
+      "horario": "Sábados, domingos y festivos · 13:00 a 16:00",
+      "precio": "19,90 €",
+      "bloques": [
+        {
+          "subtitulo": "ENTRANTES AL CENTRO",
+          "platos": [
+            "Croquetas caseras de jamón ibérico",
+            "Calamares a la andaluza con alioli suave"
+          ]
+        },
+        {
+          "subtitulo": "PRINCIPAL A ELEGIR",
+          "platos": [
+            "Arroz marinero (mín. 2 personas)",
+            "Chuletillas de cordero lechal a la brasa",
+            "Lubina a la espalda con patatas panadera"
+          ]
+        }
+      ],
+      "incluye": "Incluye pan, bebida y postre casero o café."
+    }
+  ],
+  "carta": [
+    {
+      "categoria": "Entrantes",
+      "platos": [
+        {
+          "nombre": "Patatas Bravas de la Casa",
+          "precio": "7,50 €",
+          "descripcion": "Patata gallega en dos cocciones con salsa brava casera y alioli suave.",
+          "recomendado": true,
+          "alergenos": [
+            "Huevos",
+            "Mostaza"
+          ]
+        },
+        {
+          "nombre": "Croquetas de Jamón Ibérico (6 uds)",
+          "precio": "9,00 €",
+          "descripcion": "Bechamel cremosa y rebozado crujiente.",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten",
+            "Lácteos",
+            "Huevos"
+          ]
+        }
+      ]
+    },
+    {
+      "categoria": "Arroces",
+      "platos": [
+        {
+          "nombre": "Arroz Marinero",
+          "precio": "16,50 €",
+          "descripcion": "Caldo de pescado de roca, sepia, gambón y mejillones. Precio por persona.",
+          "recomendado": true,
+          "alergenos": [
+            "Crustáceos",
+            "Moluscos",
+            "Pescado"
+          ]
+        }
+      ]
+    }
+  ]
+}

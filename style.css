@@ -1,0 +1,507 @@
+:root {
+  --color-primario: #0d1242;
+  --color-secundario: #0066ff;
+  --fondo-color: #f4f6f9;
+  --fondo-imagen: none;
+  --velo-oscuro: 0.72;
+  --texto-sobre-fondo: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #1e293b;
+  background-color: var(--fondo-color);
+  position: relative;
+  min-height: 100vh;
+  padding-bottom: 0;
+}
+
+/* Fondo con imagen y velo oscuro (funciona fluido en Android e iOS) */
+body.modo-imagen::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(rgba(13, 18, 35, var(--velo-oscuro)), rgba(13, 18, 35, var(--velo-oscuro))),
+    var(--fondo-imagen) center / cover no-repeat;
+  z-index: -1;
+}
+
+body.modo-color {
+  --texto-sobre-fondo: #0d1242;
+}
+
+.oculto {
+  display: none !important;
+}
+
+/* Banner superior */
+.banner {
+  background-color: var(--color-primario);
+  color: #ffffff;
+  text-align: center;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+/* Cabecera */
+.cabecera {
+  background: rgba(255, 255, 255, 0.96);
+  padding: 18px 16px 16px;
+  text-align: center;
+  border-bottom: 3px solid var(--color-secundario);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+#negocio-logo {
+  max-height: 64px;
+  margin-bottom: 8px;
+}
+
+#negocio-nombre {
+  font-size: 1.75rem;
+  color: var(--color-primario);
+  margin-bottom: 12px;
+  font-weight: 800;
+}
+
+.acciones-secundarias {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.btn-chip {
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  color: #1e293b;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-resena {
+  border-color: #eab308;
+  background: #fefce8;
+  color: #854d0e;
+}
+
+/* Botones principales dinámicos */
+.botones-principales {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.btn-principal {
+  flex: 1 1 45%;
+  padding: 13px 16px;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.btn-principal.activo {
+  outline: 3px solid #ffffff;
+  box-shadow: 0 0 0 5px var(--color-secundario);
+}
+
+.btn-principal:active {
+  transform: scale(0.98);
+}
+
+/* Contenedor principal */
+.contenedor {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 18px 14px;
+}
+
+/* Tarjetas de Menús */
+.menu-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  border-top: 5px solid var(--color-primario);
+}
+
+.menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.menu-titulo {
+  font-size: 1.4rem;
+  color: var(--color-primario);
+  font-weight: 800;
+}
+
+.menu-horario {
+  font-size: 0.92rem;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.menu-precio {
+  background: var(--color-secundario);
+  color: #ffffff;
+  padding: 6px 13px;
+  border-radius: 10px;
+  font-size: 1.15rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.menu-subtitulo {
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: var(--color-primario);
+  letter-spacing: 0.5px;
+  margin: 14px 0 8px;
+  text-transform: uppercase;
+}
+
+.menu-lista {
+  list-style: none;
+  padding-left: 0;
+}
+
+.menu-lista li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 1.06rem;
+  line-height: 1.5;
+  margin-bottom: 7px;
+  color: #1e293b;
+}
+
+.menu-lista li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: var(--color-secundario);
+  font-weight: 900;
+}
+
+.menu-incluye {
+  margin-top: 16px;
+  background: #f1f5f9;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: #334155;
+  text-align: center;
+}
+
+/* Buscador y Filtros de Carta */
+.buscador-box input {
+  width: 100%;
+  padding: 13px 16px;
+  border-radius: 12px;
+  border: 1.5px solid #cbd5e1;
+  font-size: 1rem;
+  background: #ffffff;
+  margin-bottom: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+.filtro-categorias {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+  scrollbar-width: none;
+}
+
+.filtro-categorias::-webkit-scrollbar {
+  display: none;
+}
+
+.pill-cat {
+  background: #ffffff;
+  color: #1e293b;
+  border: 1.5px solid #cbd5e1;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.pill-cat.activa {
+  background: var(--color-primario);
+  color: #ffffff;
+  border-color: var(--color-primario);
+}
+
+.guia-alergenos {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin-bottom: 18px;
+  font-size: 0.92rem;
+}
+
+.guia-alergenos summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #334155;
+}
+
+.lista-alergenos-guia {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.lista-alergenos-guia span {
+  background: #f1f5f9;
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+
+body.modo-color .categoria-titulo {
+  text-shadow: none;
+}
+
+.plato-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+.plato-nombre {
+  font-size: 1.14rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.plato-precio {
+  font-size: 1.14rem;
+  font-weight: 800;
+  color: var(--color-primario);
+  white-space: nowrap;
+}
+
+.plato-desc {
+  font-size: 0.98rem;
+  color: #334155;
+  line-height: 1.45;
+  margin-bottom: 10px;
+}
+
+.badge-recomendado {
+  display: inline-block;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.plato-alergenos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.tag-alergeno {
+  background: #f1f5f9;
+  color: #334155;
+  font-size: 0.84rem;
+  padding: 4px 9px;
+  border-radius: 999px;
+}
+
+/* Botón flotante Reservar mesa (compacto) */
+.btn-flotante {
+  position: fixed;
+  bottom: 14px;
+  right: 14px;
+  background: #16a34a;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 13px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 50;
+}
+
+/* Modal Info */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 100;
+}
+
+.modal-contenido {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 22px;
+  max-width: 400px;
+  width: 100%;
+  position: relative;
+}
+
+.modal-contenido h3 {
+  color: var(--color-primario);
+  margin-bottom: 12px;
+}
+
+.modal-contenido p {
+  margin-bottom: 12px;
+  font-size: 0.98rem;
+}
+
+.btn-cerrar {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+/* Footer fijo (independiente del fondo o colores del cliente) */
+.footer {
+  background-color: #050814;
+  color: #ffffff;
+  text-align: center;
+  padding: 22px 16px 85px;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  border-top: 2px solid #0066ff;
+}
+
+.credito {
+  margin-top: 14px;
+  display: flex;
+  justify-content: center;
+}
+
+.credito a,
+.credito-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffffff !important;
+  text-decoration: none !important;
+  font-size: 0.92rem;
+}
+
+.credito-logo {
+  height: 24px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Carta en un solo bloque estilo hoja de restaurante */
+.carta-bloque {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px 18px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  border-top: 5px solid var(--color-primario);
+}
+
+.carta-categoria {
+  margin-bottom: 24px;
+}
+
+.carta-categoria:last-child {
+  margin-bottom: 0;
+}
+
+.carta-cat-titulo {
+  color: var(--color-primario);
+  font-size: 1.35rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+  border-bottom: 2px solid var(--color-secundario);
+}
+
+.plato-item {
+  padding: 12px 0;
+  border-bottom: 1px dashed #cbd5e1;
+}
+
+.plato-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.plato-extras {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.plato-extras .badge-recomendado {
+  margin-bottom: 0;
+}
+
+/* Fotos de Menú y Carta */
+.menu-foto,
+.carta-foto {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  display: block;
+  margin-top: 10px;
+}
+
+.carta-foto {
+  margin-top: 0;
+  margin-bottom: 14px;
+}
+
+.carta-foto:last-child {
+  margin-bottom: 0;
+}

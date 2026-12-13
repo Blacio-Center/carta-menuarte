@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carta Digital · MenuArte</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Banner superior (solo si está activo en el plan) -->
+  <div id="banner-superior" class="banner oculto"></div>
+
+  <!-- Cabecera -->
+  <header class="cabecera">
+    <div id="logo-container" class="oculto">
+      <img id="negocio-logo" src="" alt="Logo del negocio">
+    </div>
+    <h1 id="negocio-nombre">Cargando carta...</h1>
+
+    <div class="acciones-secundarias">
+      <button id="btn-info" class="btn-chip">ℹ️ Info y Horario</button>
+      <a id="btn-resena" href="#" target="_blank" rel="noopener noreferrer" class="btn-chip btn-resena oculto">⭐ Deja una Reseña</a>
+    </div>
+
+    <!-- Botones principales dinámicos (Menús, Carta, Cervezas, Coctelería...) -->
+    <nav id="botones-principales" class="botones-principales"></nav>
+  </header>
+
+  <main class="contenedor">
+    <!-- Sección Menús -->
+    <section id="seccion-menus" class="seccion oculto">
+      <div id="lista-menus"></div>
+    </section>
+
+    <!-- Secciones extra creadas por botones personalizados -->
+    <div id="secciones-extra"></div>
+
+    <!-- Sección Carta -->
+    <section id="seccion-carta" class="seccion oculto">
+      <div class="buscador-box">
+        <input type="search" id="buscador" placeholder="🔍 Buscar plato, ingrediente...">
+      </div>
+
+      <div id="filtro-categorias" class="filtro-categorias"></div>
+
+      <details class="guia-alergenos">
+        <summary>Ver guía de iconos de alérgenos (UE)</summary>
+        <div class="lista-alergenos-guia">
+          <span>🌾 Gluten</span><span>🥛 Lácteos</span><span>🥚 Huevos</span>
+          <span>🐟 Pescado</span><span>🦐 Crustáceos</span><span>🐚 Moluscos</span>
+          <span>🥜 Cacahuetes</span><span>🌰 Frutos secos</span><span>🫘 Soja</span>
+          <span>🟡 Mostaza</span><span>🥬 Apio</span><span>⚪ Sésamo</span>
+          <span>🍷 Sulfitos</span><span>🌼 Altramuces</span>
+        </div>
+      </details>
+
+      <div id="lista-carta"></div>
+    </section>
+  </main>
+
+  <!-- Botón flotante de reserva (solo si está activo) -->
+  <a id="btn-reserva-flotante" href="#" target="_blank" rel="noopener noreferrer" class="btn-flotante oculto">
+    📅 <span id="texto-reserva">Reservar mesa</span>
+  </a>
+
+  <!-- Modal Info y Horario -->
+  <div id="modal-info" class="modal oculto">
+    <div class="modal-contenido">
+      <button id="cerrar-modal" class="btn-cerrar">✕</button>
+      <h3 id="modal-titulo">Información</h3>
+      <p><strong>🕒 Horario:</strong><br><span id="modal-horario"></span></p>
+      <p><strong>📍 Dirección:</strong><br><span id="modal-direccion"></span></p>
+    </div>
+  </div>
+
+  <!-- Pie de página -->
+<footer class="footer">
+    <p id="texto-alergenos"></p>
+    <div class="credito">
+      <a href="https://menuarte.es" target="_blank" rel="noopener noreferrer" class="credito-link">
+        <img src="img/logo2.png" alt="MenuArte" class="credito-logo">
+        <span> <strong>MenuArte</strong>  <span ></span></span>
+      </a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>document.getElementById("anio-actual").textContent = new Date().getFullYear();</script>
+</body>
+</html>
