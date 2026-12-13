@@ -1,0 +1,388 @@
+{
+  "id": "cafeterianudonorte",
+  "plan": "estandar",
+  "negocio": {
+    "nombre": "Cafetería Nudo Norte",
+    "logo": "img/cafeteria-nudo-norte.png",
+    "infoHorario": "Lunes a Domingo · 08:00 a 22:00",
+    "direccion": "guadalajara",
+    "urlResena": "",
+    "textoAlergenos": "Consulte con nuestro personal en caso de alergias o intolerancias alimentarias."
+  },
+  "diseno": {
+    "modoFondo": "imagen",
+    "fondoImagen": "img/fondo-madera.jpeg",
+    "fondoColor": "#f4f6f9",
+    "veloOscuro": 0.55,
+    "colorPrimario": "#0d1242",
+    "colorSecundario": "#0066ff"
+  },
+  "modulos": {
+    "banner": {
+      "activo": false,
+      "texto": ""
+    },
+    "reservaMesa": {
+      "activo": false,
+      "texto": "Reservar mesa",
+      "url": ""
+    },
+    "menus": false,
+    "carta": true
+  },
+  "botones": [
+    {
+      "id": "carta",
+      "texto": "Ver Carta",
+      "destino": "seccion-carta",
+      "colorFondo": "#e7f6ac",
+      "colorTexto": "#050505"
+    }
+  ],
+  "cartaModo": "texto",
+  "cartaImagenes": [],
+  "menus": [],
+  "carta": [
+    {
+      "categoria": "Desayunos",
+      "platos": [
+        {
+          "nombre": "Desayuno Mini",
+          "precio": "2,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Desayuno Madrileño",
+          "precio": "2,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Desayuno Tradicional",
+          "precio": "3,00 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Desayuno Dulce",
+          "precio": "3,00 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Desayuno Salado",
+          "precio": "5,00 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "categoria": "Cafés, Infusiones y Cacao",
+      "platos": [
+        {
+          "nombre": "Café Espresso",
+          "precio": "1,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Café Cortado",
+          "precio": "1,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Café con Leche",
+          "precio": "1,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Café Americano",
+          "precio": "1,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Café para llevar",
+          "precio": "1,70 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Café Bombón",
+          "precio": "1,80 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Capuchino",
+          "precio": "2,00 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Café Moca",
+          "precio": "2,00 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Colacao",
+          "precio": "1,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Té de Manzanilla",
+          "precio": "1,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Té de Menta",
+          "precio": "1,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "categoria": "Bollería y Churros",
+      "platos": [
+        {
+          "nombre": "Churros",
+          "precio": "0,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Porras",
+          "precio": "1,00 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Bollería",
+          "precio": "1,00 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Croissant",
+          "precio": "1,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "categoria": "Salados y Bocadillos",
+      "platos": [
+        {
+          "nombre": "Pincho de Tortilla",
+          "precio": "3,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Montaditos",
+          "precio": "3,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Bocadillos",
+          "precio": "6,00 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "categoria": "Bebidas sin Alcohol",
+      "platos": [
+        {
+          "nombre": "Agua",
+          "precio": "1,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Zumos",
+          "precio": "2,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Refrescos",
+          "precio": "2,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "categoria": "Cervezas",
+      "platos": [
+        {
+          "nombre": "Caña",
+          "precio": "1,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Botellín",
+          "precio": "1,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Doble",
+          "precio": "2,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Tercio",
+          "precio": "2,60 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Jarra",
+          "precio": "3,20 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Cerveza Semanal",
+          "precio": "3,20 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Cerveza Artesana",
+          "precio": "3,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "categoria": "Vinos y Tinto de Verano",
+      "platos": [
+        {
+          "nombre": "Vino de la casa",
+          "precio": "1,20 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Vino Rioja",
+          "precio": "2,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Vino Ribera",
+          "precio": "2,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Tinto de Verano",
+          "precio": "3,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "categoria": "Copas y Licores",
+      "platos": [
+        {
+          "nombre": "Chupito Licor",
+          "precio": "1,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Copa Licor",
+          "precio": "2,50 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Tubo Licor",
+          "precio": "2,80 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Chupito Premium",
+          "precio": "3,00 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Cubata Nacional",
+          "precio": "6,00 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Cubata Premium",
+          "precio": "7,00 €",
+          "descripcion": "",
+          "recomendado": false,
+          "alergenos": []
+        }
+      ]
+    }
+  ]
+}
