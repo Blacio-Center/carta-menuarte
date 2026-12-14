@@ -38,19 +38,14 @@ fetch(`clientes/${clienteId}.json?v=${Date.now()}`, { cache: "no-store" })
   });
 
 function iniciarCarta(data) {
+  const diseno = data.diseno || {};
+  const modulos = data.modulos || {};
+
   // Título y cabecera
   document.title = `${data.negocio.nombre} · Carta Digital`;
-  // Mostrar la primera sección disponible automáticamente al abrir
-  if (data.modulos.menus) {
-    mostrarSeccion("seccion-menus");
-  } else if (data.modulos.carta) {
-    mostrarSeccion("seccion-carta");
-  } else if (data.botones && data.botones.length) {
-    const primerBtn = data.botones.find(b => b.destino !== "url" && !b.destino.startsWith("http"));
-    if (primerBtn) {
-      mostrarSeccion(primerBtn.destino === "extra" ? `extra-${primerBtn.id}` : primerBtn.destino);
-    }
-  }
+  document.documentElement.style.setProperty("--header-bg", diseno.headerFondo || "#ffffff");
+  document.documentElement.style.setProperty("--header-texto", diseno.headerTexto || diseno.colorPrimario || "#0d1242");
+
   document.getElementById("negocio-nombre").textContent = data.negocio.nombre;
 
   if (data.negocio.logo) {
@@ -71,44 +66,66 @@ function iniciarCarta(data) {
 
   // Diseño y fondo (Imagen vs Color)
   const root = document.documentElement;
-  root.style.setProperty("--color-primario", data.diseno.colorPrimario || "#0d1242");
-  root.style.setProperty("--color-secundario", data.diseno.colorSecundario || "#0066ff");
-  root.style.setProperty("--fondo-color", data.diseno.fondoColor || "#f4f6f9");
-  root.style.setProperty("--velo-oscuro", data.diseno.veloOscuro ?? 0.72);
+  root.style.setProperty("--color-primario", diseno.colorPrimario || "#0d1242");
+  root.style.setProperty("--color-secundario", diseno.colorSecundario || "#0066ff");
+  root.style.setProperty("--fondo-color", diseno.fondoColor || "#f4f6f9");
+  root.style.setProperty("--velo-oscuro", diseno.veloOscuro ?? 0.72);
 
-  if (data.diseno.modoFondo === "imagen" && data.diseno.fondoImagen) {
+  if (diseno.modoFondo === "imagen" && diseno.fondoImagen) {
     document.body.classList.add("modo-imagen");
-    root.style.setProperty("--fondo-imagen", `url("${data.diseno.fondoImagen}")`);
+    root.style.setProperty("--fondo-imagen", `url("${diseno.fondoImagen}")`);
   } else {
     document.body.classList.add("modo-color");
   }
 
-  // Módulos opcionales (Banner y Reserva)
-  if (data.modulos.banner && data.modulos.banner.activo) {
-    const banner = document.getElementById("banner-superior");
-    banner.textContent = data.modulos.banner.texto;
-    banner.classList.remove("oculto");
+  // Módulos opcionales (Banner superior por día + parpadeo)
+  const bannerEl = document.getElementById("banner-superior");
+  if (bannerEl) {
+    const bannerActivo = typeof modulos.banner === "object"
+      ? !!modulos.banner.activo
+      : !!modulos.banner;
+
+    if (bannerActivo) {
+      const diasSemana = ["domingo", "lunes", "martes", "miercoles", "jueves", "viernes", "sabado"];
+      const hoyKey = diasSemana[new Date().getDay()];
+      const textoDelDia = data.bannerDias?.[hoyKey]?.trim();
+      const textoBannerFinal =
+        textoDelDia ||
+        modulos.banner?.texto ||
+        data.bannerTexto ||
+        data.negocio?.bannerTexto ||
+        "";
+
+      if (textoBannerFinal) {
+        bannerEl.textContent = textoBannerFinal;
+        bannerEl.classList.remove("oculto");
+        if (modulos.bannerParpadeo !== false) {
+          bannerEl.classList.add("banner-parpadeo");
+        } else {
+          bannerEl.classList.remove("banner-parpadeo");
+        }
+      } else {
+        bannerEl.classList.add("oculto");
+      }
+    } else {
+      bannerEl.classList.add("oculto");
+    }
   }
 
-  if (data.modulos.reservaMesa && data.modulos.reservaMesa.activo) {
+  // Botón flotante Reservar mesa
+  if (modulos.reservaMesa && modulos.reservaMesa.activo) {
     const btnReserva = document.getElementById("btn-reserva-flotante");
-    btnReserva.href = data.modulos.reservaMesa.url;
-    document.getElementById("texto-reserva").textContent = data.modulos.reservaMesa.texto || "Reservar mesa";
+    btnReserva.href = modulos.reservaMesa.url;
+    document.getElementById("texto-reserva").textContent = modulos.reservaMesa.texto || "Reservar mesa";
     btnReserva.classList.remove("oculto");
   }
 
   // Pintar botones principales dinámicos
-  renderBotones(data.botones);
+  renderBotones(data.botones || []);
 
   // Pintar contenido
-  if (data.modulos.menus) renderMenus(data.menus);
-  if (data.modulos.carta) {
-    renderFiltrosCategorias(data.carta);
-    renderCarta(data.carta);
-  }
-
-  // Mostrar la primera sección disponible por defecto
- if (data.modulos.carta) {
+  if (modulos.menus) renderMenus(data.menus || []);
+  if (modulos.carta) {
     if (data.cartaModo === "imagen") {
       document.querySelector(".buscador-box").classList.add("oculto");
       document.getElementById("filtro-categorias").classList.add("oculto");
@@ -118,12 +135,25 @@ function iniciarCarta(data) {
         ? `<div class="carta-bloque">${fotos.map(src => `<img src="${src}" alt="Carta" class="carta-foto">`).join("")}</div>`
         : `<div class="carta-bloque"><p style="text-align:center;color:#64748b;">No hay fotos de la carta configuradas.</p></div>`;
     } else {
-      renderFiltrosCategorias(data.carta);
-      renderCarta(data.carta);
+      renderFiltrosCategorias(data.carta || []);
+      renderCarta(data.carta || []);
     }
   }
+
+  // Mostrar la primera sección disponible automáticamente al abrir
+  if (modulos.menus) {
+    mostrarSeccion("seccion-menus");
+  } else if (modulos.carta) {
+    mostrarSeccion("seccion-carta");
+  } else if (data.botones && data.botones.length) {
+    const primerBtn = data.botones.find(b => b.destino !== "url" && !b.destino.startsWith("http"));
+    if (primerBtn) {
+      mostrarSeccion(primerBtn.destino === "extra" ? `extra-${primerBtn.id}` : primerBtn.destino);
+    }
+  }
+
   // Eventos de buscador y modal
-  document.getElementById("buscador").addEventListener("input", () => renderCarta(data.carta));
+  document.getElementById("buscador").addEventListener("input", () => renderCarta(data.carta || []));
   document.getElementById("btn-info").addEventListener("click", () => {
     document.getElementById("modal-info").classList.remove("oculto");
   });
@@ -233,6 +263,7 @@ function renderMenus(menus) {
     </article>
   `).join("");
 }
+
 function renderFiltrosCategorias(carta) {
   const cont = document.getElementById("filtro-categorias");
   const categorias = ["Todas", ...carta.map(c => c.categoria)];

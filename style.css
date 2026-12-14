@@ -5,6 +5,8 @@
   --fondo-imagen: none;
   --velo-oscuro: 0.72;
   --texto-sobre-fondo: #ffffff;
+  --header-bg: #ffffff;
+  --header-texto: #0d1242;
 }
 
 * {
@@ -55,7 +57,7 @@ body.modo-color {
 
 /* Cabecera */
 .cabecera {
-  background: rgba(255, 255, 255, 0.96);
+ background-color: var(--header-bg);
   padding: 18px 16px 16px;
   text-align: center;
   border-bottom: 3px solid var(--color-secundario);
@@ -69,7 +71,7 @@ body.modo-color {
 
 #negocio-nombre {
   font-size: 1.75rem;
-  color: var(--color-primario);
+  color: var(--header-texto);
   margin-bottom: 12px;
   font-weight: 800;
 }
@@ -504,4 +506,19 @@ body.modo-color .categoria-titulo {
 
 .carta-foto:last-child {
   margin-bottom: 0;
+}
+
+@keyframes parpadeoSutil {
+  0%, 100% {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.35);
+  }
+  50% {
+    color: rgba(255, 255, 255, 0.35);
+    text-shadow: none;
+  }
+}
+
+#banner-superior.banner-parpadeo {
+  animation: parpadeoSutil 1.8s ease-in-out infinite !important;
 }

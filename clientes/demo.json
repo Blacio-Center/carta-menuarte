@@ -2,7 +2,7 @@
   "id": "demo",
   "plan": "premium",
   "negocio": {
-    "nombre": "MenuArte Demo",
+    "nombre": "Aqui tu nombre y logo",
     "logo": "",
     "infoHorario": "Lunes a Domingo · 13:00 a 16:00 y 20:00 a 23:30",
     "direccion": "Calle Mayor 15, Madrid",
@@ -13,9 +13,11 @@
     "modoFondo": "imagen",
     "fondoImagen": "img/fondo-madera.jpeg",
     "fondoColor": "#f4f6f9",
-    "veloOscuro": 0.1,
+    "veloOscuro": 0.55,
     "colorPrimario": "#0d1242",
-    "colorSecundario": "#0066ff"
+    "colorSecundario": "#0066ff",
+    "headerFondo": "#f5f0f0",
+    "headerTexto": "#000000"
   },
   "modulos": {
     "banner": {
@@ -28,7 +30,8 @@
       "url": "https://wa.me/34600000000?text=Hola,%20quiero%20reservar%20una%20mesa"
     },
     "menus": true,
-    "carta": true
+    "carta": true,
+    "bannerParpadeo": true
   },
   "botones": [
     {
