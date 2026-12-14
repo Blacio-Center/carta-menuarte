@@ -22,7 +22,7 @@ let categoriaActiva = "Todas";
 const params = new URLSearchParams(window.location.search);
 const clienteId = params.get("c") || "demo";
 
-fetch(`clientes/${clienteId}.json`)
+fetch(`clientes/${clienteId}.json?v=${Date.now()}`, { cache: "no-store" })
   .then(res => {
     if (!res.ok) throw new Error("No encontrado");
     return res.json();
