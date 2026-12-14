@@ -313,6 +313,11 @@ function renderCarta(carta) {
             </div>
           </div>
         `).join("")}
+        ${cat.imagen ? `
+          <div class="categoria-collage-box">
+            <img src="${cat.imagen}" alt="Platos de ${cat.categoria}" class="categoria-collage-img" loading="lazy">
+          </div>
+        ` : ""}
       </div>
     `;
   });

@@ -522,3 +522,18 @@ body.modo-color .categoria-titulo {
 #banner-superior.banner-parpadeo {
   animation: parpadeoSutil 1.8s ease-in-out infinite !important;
 }
+
+.categoria-collage-box {
+  margin-top: 14px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.categoria-collage-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
