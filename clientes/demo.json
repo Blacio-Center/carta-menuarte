@@ -8,7 +8,11 @@
     "direccion": "Calle Mayor 15, Madrid",
     "urlResena": "https://g.page/r/ejemplo/review",
     "textoAlergenos": "Consulte con nuestro personal en caso de alergias o intolerancias alimentarias.",
-    "infoEventos": "Organizamos cumpleaños, cenas de empresa y celebraciones. Consúltanos en el Local o WhatsApp."
+    "infoEventos": "Organizamos cumpleaños, cenas de empresa y celebraciones. Consúltanos en el Local o WhatsApp.",
+    "instagram": "TU IMSTAGRAM",
+    "facebook": "TU FACEBOOK",
+    "tiktok": "TU TIKTOK",
+    "web": "TU PAGINA WEB"
   },
   "diseno": {
     "modoFondo": "imagen",

@@ -71,6 +71,28 @@ if (boxEventos) {
   } else {
     boxEventos.classList.add("oculto");
   }
+}  
+  const boxEnlaces = document.getElementById("modal-enlaces-box");
+const contEnlaces = document.getElementById("modal-enlaces");
+if (boxEnlaces && contEnlaces) {
+  const enlaces = [
+    { url: data.negocio.instagram, texto: "📸 Instagram" },
+    { url: data.negocio.facebook, texto: "👍 Facebook" },
+    { url: data.negocio.tiktok, texto: "🎵 TikTok" },
+    { url: data.negocio.web, texto: "🌐 Página Web" }
+  ].filter(e => e.url && e.url.trim());
+
+  if (enlaces.length) {
+    contEnlaces.innerHTML = enlaces.map(e => `
+      <a href="${e.url}" target="_blank" rel="noopener" style="display:inline-block; padding:6px 12px; border-radius:8px; background:#f1f5f9; color:#0f172a; text-decoration:none; font-size:0.85rem; font-weight:600; border:1px solid #cbd5e1;">
+        ${e.texto}
+      </a>
+    `).join("");
+    boxEnlaces.classList.remove("oculto");
+  } else {
+    boxEnlaces.classList.add("oculto");
+  }
+
 }
 
   // Diseño y fondo (Imagen vs Color)

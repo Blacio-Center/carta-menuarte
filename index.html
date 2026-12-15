@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Carta Digital · MenuArte</title>
   <!--para actualizar la version de numero-->
-  <link rel="stylesheet" href="style.css?v=4.1">
+  <link rel="stylesheet" href="style.css?v=4.2">
 </head>
 <body>
   <!-- Banner superior (solo si está activo en el plan) -->
@@ -72,6 +72,10 @@
       <p><strong>🕒 Horario:</strong><br><span id="modal-horario"></span></p>
       <p><strong>📍 Dirección:</strong><br><span id="modal-direccion"></span></p>
       <div id="modal-eventos-box" class="oculto" style="margin-top: 12px;">
+        <div id="modal-enlaces-box" class="oculto" style="margin-top: 14px;">
+  <p style="margin-bottom: 8px;"><strong>🔗 Redes y Web:</strong></p>
+  <div id="modal-enlaces" style="display: flex; flex-wrap: wrap; gap: 8px;"></div>
+</div>
   <p><strong>🎉 Eventos y reservas:</strong></p>
   <p id="modal-eventos"></p>
 </div>
@@ -89,7 +93,7 @@
     </div>
   </footer>
   <!--para actualizar la version de numero de la app-->
-  <script src="app.js?v=4.1"></script>
-  <script>document.getElementById("anio-actual").textContent = new Date().getFullYear();</script>
+  <script src="app.js?v=4.2"></script>
+  <script>const elAnio = document.getElementById("anio-actual"); if (elAnio) elAnio.textContent = new Date().getFullYear();</script>
 </body>
 </html>
