@@ -92,8 +92,48 @@ if (boxEnlaces && contEnlaces) {
   } else {
     boxEnlaces.classList.add("oculto");
   }
-
 }
+const btnHistoria = document.getElementById("btn-historia");
+  const modalHistoria = document.getElementById("modal-historia");
+  if (btnHistoria && modalHistoria) {
+    const tieneHistoria =
+      (data.negocio.historiaTexto && data.negocio.historiaTexto.trim()) ||
+      (data.negocio.historiaAnio && data.negocio.historiaAnio.trim()) ||
+      (data.negocio.historiaImagen && data.negocio.historiaImagen.trim());
+
+    if (tieneHistoria) {
+      btnHistoria.classList.remove("oculto");
+      document.getElementById("modal-historia-titulo").textContent = data.negocio.nombre;
+
+      const elAnio = document.getElementById("modal-historia-anio");
+      if (data.negocio.historiaAnio && data.negocio.historiaAnio.trim()) {
+        elAnio.textContent = data.negocio.historiaAnio;
+        elAnio.classList.remove("oculto");
+      } else {
+        elAnio.classList.add("oculto");
+      }
+
+      const elImg = document.getElementById("modal-historia-img");
+      if (data.negocio.historiaImagen && data.negocio.historiaImagen.trim()) {
+        elImg.src = data.negocio.historiaImagen;
+        elImg.classList.remove("oculto");
+      } else {
+        elImg.classList.add("oculto");
+      }
+
+      document.getElementById("modal-historia-texto").textContent = data.negocio.historiaTexto || "";
+      document.getElementById("modal-historia-texto").textContent = data.negocio.historiaTexto || "";
+
+    btnHistoria.onclick = () => modalHistoria.classList.remove("oculto");
+    document.getElementById("cerrar-modal-historia").onclick = () => modalHistoria.classList.add("oculto");
+    modalHistoria.onclick = (e) => {
+      if (e.target.id === "modal-historia") modalHistoria.classList.add("oculto");
+    };
+  } else {
+
+      btnHistoria.classList.add("oculto");
+    }
+  }
 
   // Diseño y fondo (Imagen vs Color)
   const root = document.documentElement;
@@ -194,6 +234,17 @@ if (boxEnlaces && contEnlaces) {
   document.getElementById("modal-info").addEventListener("click", e => {
     if (e.target.id === "modal-info") e.target.classList.add("oculto");
   });
+  if (btnHistoria && modalHistoria) {
+    btnHistoria.addEventListener("click", () => {
+      modalHistoria.classList.remove("oculto");
+    });
+    document.getElementById("cerrar-modal-historia").addEventListener("click", () => {
+      modalHistoria.classList.add("oculto");
+    });
+    modalHistoria.addEventListener("click", e => {
+      if (e.target.id === "modal-historia") modalHistoria.classList.add("oculto");
+    });
+  }
 }
 
 function renderBotones(botones) {
