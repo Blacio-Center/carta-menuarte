@@ -63,6 +63,15 @@ function iniciarCarta(data) {
   document.getElementById("modal-titulo").textContent = data.negocio.nombre;
   document.getElementById("modal-horario").textContent = data.negocio.infoHorario || "Consultar en el local";
   document.getElementById("modal-direccion").textContent = data.negocio.direccion || "";
+  const boxEventos = document.getElementById("modal-eventos-box");
+if (boxEventos) {
+  if (data.negocio.infoEventos && data.negocio.infoEventos.trim()) {
+    document.getElementById("modal-eventos").textContent = data.negocio.infoEventos;
+    boxEventos.classList.remove("oculto");
+  } else {
+    boxEventos.classList.add("oculto");
+  }
+}
 
   // Diseño y fondo (Imagen vs Color)
   const root = document.documentElement;
