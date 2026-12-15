@@ -1,5 +1,5 @@
 {
-  "id": "cafeterianudonorte",
+  "id": "cafetera-nudo-norte",
   "plan": "estandar",
   "negocio": {
     "nombre": "Cafetería Nudo Norte",
@@ -15,7 +15,7 @@
     "fondoColor": "#f4f6f9",
     "veloOscuro": 0.55,
     "colorPrimario": "#0d1242",
-    "colorSecundario": "#fbff00"
+    "colorSecundario": "#542f15"
   },
   "modulos": {
     "banner": {
@@ -28,14 +28,15 @@
       "url": ""
     },
     "menus": false,
-    "carta": true
+    "carta": true,
+    "bannerParpadeo": false
   },
   "botones": [
     {
       "id": "carta",
       "texto": "CARTA",
       "destino": "seccion-carta",
-      "colorFondo": "#ce0909",
+      "colorFondo": "#542f15",
       "colorTexto": "#ffffff"
     }
   ],
@@ -71,7 +72,10 @@
           "precio": "3,00 €",
           "descripcion": "Tostadas con tomate o mermelada + café, te o colacao.",
           "recomendado": false,
-          "alergenos": []
+          "alergenos": [
+            "Gluten",
+            "Lácteos"
+          ]
         },
         {
           "nombre": "Desayuno Dulce",
@@ -276,14 +280,18 @@
           "precio": "2,50 €",
           "descripcion": "Naranja, piña y melocoton.",
           "recomendado": false,
-          "alergenos": []
+          "alergenos": [
+            "Gluten"
+          ]
         },
         {
           "nombre": "Refrescos",
           "precio": "2,60 €",
           "descripcion": "Fanta, Coca-Cola, Nestea, acuarios.",
           "recomendado": false,
-          "alergenos": []
+          "alergenos": [
+            "Gluten"
+          ]
         }
       ]
     },
@@ -354,21 +362,27 @@
           "precio": "2,50 €",
           "descripcion": "Copa de D.O.Ca. Rioja: equilibrado, aromático y con notas afrutadas.",
           "recomendado": false,
-          "alergenos": []
+          "alergenos": [
+            "Sulfitos"
+          ]
         },
         {
           "nombre": "Vino Ribera",
           "precio": "2,50 €",
           "descripcion": "Copa de D.O. Ribera del Duero: con cuerpo, intenso y elegante en boca.",
           "recomendado": false,
-          "alergenos": []
+          "alergenos": [
+            "Sulfitos"
+          ]
         },
         {
           "nombre": "Tinto de Verano",
           "precio": "3,50 €",
           "descripcion": "Vino tinto mezclado con refresco bien frío y una rodaja de limón.",
           "recomendado": true,
-          "alergenos": []
+          "alergenos": [
+            "Sulfitos"
+          ]
         }
       ]
     },
