@@ -1,3 +1,22 @@
+// === FASE 3: ESTADÍSTICAS MENUUARTE ===
+const SB_URL = "https://vygyguwcmkujullawvac.supabase.co";
+const SB_KEY = "sb_publishable_QCZfM8O6_e3lDnutY5KcdA_uzEGgU9N";
+
+function registrarEvento(clienteId, tipo, detalle = "") {
+  if (!SB_URL.startsWith("http") || !clienteId) return;
+  const params = new URLSearchParams(window.location.search);
+  const origen = params.get("src") || "directo";
+
+  fetch(`${SB_URL}/rest/v1/eventos_carta`, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      apikey: SB_KEY,
+      Authorization: `Bearer ${SB_KEY}`,
+    },
+    body: JSON.stringify({ cliente_id: clienteId, tipo, origen, detalle }),
+  }).catch(() => {}); // Si falla, no afecta a la carta
+}
 const ICONOS_ALERGENOS = {
   "Gluten": "🌾",
   "Lácteos": "🥛",
@@ -40,6 +59,8 @@ fetch(`clientes/${clienteId}.json?v=${Date.now()}`, { cache: "no-store" })
 function iniciarCarta(data) {
   const diseno = data.diseno || {};
   const modulos = data.modulos || {};
+  const clienteActual = new URLSearchParams(window.location.search).get("c") || "demo";
+registrarEvento(clienteActual, "visita");
 
   // Título y cabecera
   document.title = `${data.negocio.nombre} · Carta Digital`;
