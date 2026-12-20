@@ -20,8 +20,8 @@
   },
   "modulos": {
     "banner": {
-      "activo": false,
-      "texto": ""
+      "activo": true,
+      "texto": "Prueba nuestros bocadillos XL,"
     },
     "reservaMesa": {
       "activo": false,
@@ -30,7 +30,7 @@
     },
     "menus": false,
     "carta": true,
-    "bannerParpadeo": false
+    "bannerParpadeo": true
   },
   "botones": [
     {
