@@ -21,7 +21,7 @@
   "modulos": {
     "banner": {
       "activo": true,
-      "texto": "Prueba nuestros bocadillos XL,"
+      "texto": "Prueba nuestros bocadillos XL. Te esperamos"
     },
     "reservaMesa": {
       "activo": false,

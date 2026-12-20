@@ -1,0 +1,447 @@
+{
+  "id": "cafetera-nudo-norte",
+  "plan": "estandar",
+  "negocio": {
+    "nombre": "Cafetería Nudo Norte",
+    "logo": "img/cafeteria-nudo-norte.png",
+    "infoHorario": "Lunes a Sábado · 07:00 a 15:00 Y 17:00 a 21:00  Domingos 08:00 a 15:00",
+    "direccion": "Av. Del Atance , 20  19005 - Guadalajara",
+    "urlResena": "https://g.page/r/CS7FKZxE0VoEEBM/review",
+    "textoAlergenos": "Consulte con nuestro personal en caso de alergias o intolerancias alimentarias.",
+    "infoEventos": "Se pueden hacer reservas para Celebraciones. Consúltanos en el Local o WhatsApp."
+  },
+  "diseno": {
+    "modoFondo": "imagen",
+    "fondoImagen": "img/fondo-madera.jpeg",
+    "fondoColor": "#f4f6f9",
+    "veloOscuro": 0.55,
+    "colorPrimario": "#0d1242",
+    "colorSecundario": "#542f15"
+  },
+  "modulos": {
+    "banner": {
+      "activo": true,
+      "texto": "Prueba nuestros bocadillos XL. Te esperamos"
+    },
+    "reservaMesa": {
+      "activo": false,
+      "texto": "Reservar mesa",
+      "url": ""
+    },
+    "menus": false,
+    "carta": true,
+    "bannerParpadeo": true
+  },
+  "botones": [
+    {
+      "id": "carta",
+      "texto": "CARTA",
+      "destino": "seccion-carta",
+      "colorFondo": "#542f15",
+      "colorTexto": "#ffffff"
+    }
+  ],
+  "cartaModo": "texto",
+  "cartaImagenes": [],
+  "menus": [],
+  "carta": [
+    {
+      "categoria": "Desayunos",
+      "platos": [
+        {
+          "nombre": "Desayuno Mini",
+          "precio": "2,50 €",
+          "descripcion": "1/2 Tostada con tomate o mermelada + café, te o colacao.",
+          "recomendado": false,
+          "alergenos": [
+            "Lácteos",
+            "Gluten"
+          ]
+        },
+        {
+          "nombre": "Desayuno Madrileño",
+          "precio": "2,50 €",
+          "descripcion": "Churros + café o colacao.",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten",
+            "Lácteos"
+          ]
+        },
+        {
+          "nombre": "Desayuno Tradicional",
+          "precio": "3,00 €",
+          "descripcion": "Tostadas con tomate o mermelada + café, te o colacao.",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten",
+            "Lácteos"
+          ]
+        },
+        {
+          "nombre": "Desayuno Dulce",
+          "precio": "3,00 €",
+          "descripcion": "Croissant a la plancha + café o colacao.",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten",
+            "Lácteos"
+          ]
+        },
+        {
+          "nombre": "Desayuno Salado",
+          "precio": "5,00 €",
+          "descripcion": "Pincho de tortilla + pan +café, te o colacao.",
+          "recomendado": true,
+          "alergenos": [
+            "Gluten",
+            "Huevos",
+            "Lácteos"
+          ]
+        }
+      ]
+    },
+    {
+      "categoria": "Cafés y Infusiones",
+      "platos": [
+        {
+          "nombre": "Café Espresso",
+          "precio": "1,60 €",
+          "descripcion": "La esencia pura del café: corto, intenso y aromático (30 ml).",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Café Cortado",
+          "precio": "1,60 €",
+          "descripcion": "Un shot de espresso suavizado con un toque de leche cremada.",
+          "recomendado": false,
+          "alergenos": [
+            "Lácteos"
+          ]
+        },
+        {
+          "nombre": "Café con Leche",
+          "precio": "1,60 €",
+          "descripcion": "El equilibrio perfecto entre la intensidad del espresso y leche vaporizada.",
+          "recomendado": false,
+          "alergenos": [
+            "Lácteos"
+          ]
+        },
+        {
+          "nombre": "Café Americano",
+          "precio": "1,60 €",
+          "descripcion": "Espresso alargado con agua caliente: suave, limpio y aromático.",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Café para llevar",
+          "precio": "1,70 €",
+          "descripcion": "Tu café favorito listo para acompañarte donde vayas.",
+          "recomendado": false,
+          "alergenos": [
+            "Lácteos"
+          ]
+        },
+        {
+          "nombre": "Colacao",
+          "precio": "1,60 €",
+          "descripcion": "El clásico cacao soluble batido con leche caliente, cremoso y lleno de sabor.",
+          "recomendado": false,
+          "alergenos": [
+            "Lácteos",
+            "Gluten"
+          ]
+        },
+        {
+          "nombre": "Té de Manzanilla",
+          "precio": "1,60 €",
+          "descripcion": "Infusión floral, suave y reconfortante de notas dulces y naturales.",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Té de Menta",
+          "precio": "1,60 €",
+          "descripcion": "Infusión herbal intensa y refrescante, ideal para limpiar el paladar.",
+          "recomendado": false,
+          "alergenos": []
+        }
+      ]
+    },
+    {
+      "categoria": "Bollería y Churros",
+      "platos": [
+        {
+          "nombre": "Churros",
+          "precio": "0,50 €",
+          "descripcion": "Precio unidad.",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten",
+            "Lácteos",
+            "Huevos"
+          ]
+        },
+        {
+          "nombre": "Porras",
+          "precio": "1,00 €",
+          "descripcion": "Precio unidad.",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten",
+            "Lácteos",
+            "Huevos"
+          ]
+        },
+        {
+          "nombre": "Bollería",
+          "precio": "1,00 €",
+          "descripcion": "Napolitana, ensaimada, magdalena. ",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten",
+            "Lácteos",
+            "Huevos"
+          ]
+        },
+        {
+          "nombre": "Croissant",
+          "precio": "1,60 €",
+          "descripcion": "Precio unidad.",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten",
+            "Lácteos",
+            "Huevos"
+          ]
+        }
+      ]
+    },
+    {
+      "categoria": "Salados y Bocadillos",
+      "platos": [
+        {
+          "nombre": "Pincho de Tortilla",
+          "precio": "3,50 €",
+          "descripcion": "Una deliciosa porción de tortilla de patatas recién hecha + pan.",
+          "recomendado": true,
+          "alergenos": [
+            "Gluten",
+            "Lácteos",
+            "Huevos"
+          ]
+        },
+        {
+          "nombre": "Montaditos XL",
+          "precio": "3,50 €",
+          "descripcion": "Pan crujiente (25 cm) a elegir: lomo, tortilla, calamares, pollo, bacon, jamón o queso.",
+          "recomendado": true,
+          "alergenos": [
+            "Gluten",
+            "Huevos",
+            "Lácteos",
+            "Moluscos",
+            "Soja",
+            "Sulfitos",
+            "Sésamo"
+          ]
+        },
+        {
+          "nombre": "Bocadillos XL",
+          "precio": "6,00 €",
+          "descripcion": "Pan crujiente (35 cm) a elegir: lomo, tortilla, calamares, pollo, bacon, jamón o queso.",
+          "recomendado": true,
+          "alergenos": [
+            "Gluten",
+            "Lácteos",
+            "Huevos",
+            "Moluscos",
+            "Soja",
+            "Sésamo",
+            "Sulfitos"
+          ]
+        }
+      ]
+    },
+    {
+      "categoria": "Bebidas sin Alcohol",
+      "platos": [
+        {
+          "nombre": "Agua",
+          "precio": "1,50 €",
+          "descripcion": "Botella de 1/2 litro.",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Zumos",
+          "precio": "2,50 €",
+          "descripcion": "Naranja, piña y melocoton.",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten"
+          ]
+        },
+        {
+          "nombre": "Refrescos",
+          "precio": "2,60 €",
+          "descripcion": "Fanta, Coca-Cola, Nestea, acuarios.",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten"
+          ]
+        }
+      ]
+    },
+    {
+      "categoria": "Cervezas",
+      "platos": [
+        {
+          "nombre": "Caña",
+          "precio": "1,60 €",
+          "descripcion": "Cerveza de barril recién tirada, fría y con espuma cremosa (200 ml).",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten"
+          ]
+        },
+        {
+          "nombre": "Botellín",
+          "precio": "1,60 €",
+          "descripcion": "El formato clásico de cristal bien frío, refrescante y ligero (200 ml).",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten"
+          ]
+        },
+        {
+          "nombre": "Doble",
+          "precio": "2,60 €",
+          "descripcion": "Cerveza de barril bien fría en formato mediano, con crema perfecta (330 ml).",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten"
+          ]
+        },
+        {
+          "nombre": "Tercio",
+          "precio": "2,60 €",
+          "descripcion": " Botella de cristal bien fría con todo el sabor y cuerpo de la cerveza (330 ml).",
+          "recomendado": false,
+          "alergenos": [
+            "Gluten"
+          ]
+        },
+        {
+          "nombre": "Jarra",
+          "precio": "3,20 €",
+          "descripcion": "Formato grande de cerveza de barril helada para disfrutar sin prisas (500 ml).",
+          "recomendado": true,
+          "alergenos": [
+            "Gluten"
+          ]
+        }
+      ]
+    },
+    {
+      "categoria": "Vinos",
+      "platos": [
+        {
+          "nombre": "Vino de la casa",
+          "precio": "1,20 €",
+          "descripcion": "Copa de vino joven y versátil, ideal para el día a día.",
+          "recomendado": false,
+          "alergenos": [
+            "Sulfitos"
+          ]
+        },
+        {
+          "nombre": "Vino Rioja",
+          "precio": "2,50 €",
+          "descripcion": "Copa de D.O.Ca. Rioja: equilibrado, aromático y con notas afrutadas.",
+          "recomendado": false,
+          "alergenos": [
+            "Sulfitos"
+          ]
+        },
+        {
+          "nombre": "Vino Ribera",
+          "precio": "2,50 €",
+          "descripcion": "Copa de D.O. Ribera del Duero: con cuerpo, intenso y elegante en boca.",
+          "recomendado": false,
+          "alergenos": [
+            "Sulfitos"
+          ]
+        },
+        {
+          "nombre": "Tinto de Verano",
+          "precio": "3,50 €",
+          "descripcion": "Vino tinto mezclado con refresco bien frío y una rodaja de limón.",
+          "recomendado": true,
+          "alergenos": [
+            "Sulfitos"
+          ]
+        }
+      ]
+    },
+    {
+      "categoria": "Copas y Licores",
+      "platos": [
+        {
+          "nombre": "Chupito Licor",
+          "precio": "1,50 €",
+          "descripcion": "El toque final perfecto: un trago corto de nuestros licores clásicos.",
+          "recomendado": false,
+          "alergenos": [
+            "Lácteos",
+            "Frutos secos"
+          ]
+        },
+        {
+          "nombre": "Copa Licor",
+          "precio": "2,50 €",
+          "descripcion": "Selección de licores tradicionales servidos solos o con hielo.",
+          "recomendado": false,
+          "alergenos": [
+            "Lácteos",
+            "Frutos secos"
+          ]
+        },
+        {
+          "nombre": "Tubo Licor",
+          "precio": "2,80 €",
+          "descripcion": " Servicio largo de licor con hielo, suave y refrescante.",
+          "recomendado": false,
+          "alergenos": [
+            "Lácteos",
+            "Frutos secos"
+          ]
+        },
+        {
+          "nombre": "Chupito Premium",
+          "precio": "3,00 €",
+          "descripcion": "Destilados y licores de gama alta servidos bien fríos en formato corto.",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Cubata Nacional",
+          "precio": "6,00 €",
+          "descripcion": "Tu combinado favorito con destilados nacionales y refresco a elegir.",
+          "recomendado": false,
+          "alergenos": []
+        },
+        {
+          "nombre": "Cubata Premium",
+          "precio": "7,00 €",
+          "descripcion": "Combinado elaborado con marcas premium, hielo cristalino y su refresco ideal.",
+          "recomendado": false,
+          "alergenos": []
+        }
+      ]
+    }
+  ]
+}
