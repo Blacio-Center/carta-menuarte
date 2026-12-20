@@ -11,8 +11,7 @@ function registrarEvento(clienteId, tipo, detalle = "") {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
-      apikey: SB_KEY,
-      Authorization: `Bearer ${SB_KEY}`,
+      apikey: SB_KEY,      
     },
     body: JSON.stringify({ cliente_id: clienteId, tipo, origen, detalle }),
   }).catch(() => {}); // Si falla, no afecta a la carta
